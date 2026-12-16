@@ -2,7 +2,7 @@
 
 A production-grade, local-first collaborative document editor with offline synchronization, CRDT-based deterministic conflict resolution, granular version control, role-based access control, and AI-powered writing assistance.
 
-**Built for the House of Edtech Fullstack Developer Assignment — June 2026**
+**Live demo:** [syncscribe.boad.in](https://syncscribe.boad.in)
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js)
 ![React](https://img.shields.io/badge/React-19-blue?logo=react)
@@ -81,8 +81,8 @@ A production-grade, local-first collaborative document editor with offline synch
 
 ```bash
 # Clone the repository
-git clone https://github.com/abhishek/syncscribe.git
-cd syncscribe
+git clone https://github.com/abhishekgurjarin/SyncScribe.git
+cd SyncScribe
 
 # Install dependencies
 npm install --legacy-peer-deps
@@ -159,4 +159,4 @@ Client → [Size Check: max 1MB] → [Rate Limiter: 100 msg/s] →
 
 ---
 
-Built with ♥ for the House of Edtech Fullstack Developer Assignment
+Built with ♥ by [Abhishek Gurjar](https://abhishekgurjar.boad.in)
