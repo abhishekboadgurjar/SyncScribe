@@ -57,7 +57,7 @@ export function Footer() {
             </p>
             <div className="flex items-center gap-3">
               <Link
-                href="https://github.com/abhishekgurjarin"
+                href="https://github.com/abhishekboadgurjar"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"
@@ -67,7 +67,7 @@ export function Footer() {
                 <span>GitHub</span>
               </Link>
               <Link
-                href="https://www.linkedin.com/in/abhishekgurjarin/"
+                href="https://www.linkedin.com/in/abhishekboadgurjar/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-1.5 text-xs text-muted-foreground hover:text-foreground transition-colors"

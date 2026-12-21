@@ -81,7 +81,7 @@ A production-grade, local-first collaborative document editor with offline synch
 
 ```bash
 # Clone the repository
-git clone https://github.com/abhishekgurjarin/SyncScribe.git
+git clone https://github.com/abhishekboadgurjar/SyncScribe.git
 cd SyncScribe
 
 # Install dependencies
@@ -153,8 +153,8 @@ Client → [Size Check: max 1MB] → [Rate Limiter: 100 msg/s] →
 ## 👤 Developer
 
 - **Name**: Abhishek Gurjar
-- **GitHub**: [github.com/abhishekgurjarin](https://github.com/abhishekgurjarin)
-- **LinkedIn**: [linkedin.com/in/abhishekgurjarin](https://www.linkedin.com/in/abhishekgurjarin/)
+- **GitHub**: [github.com/abhishekboadgurjar](https://github.com/abhishekboadgurjar)
+- **LinkedIn**: [linkedin.com/in/abhishekboadgurjar](https://www.linkedin.com/in/abhishekboadgurjar/)
 - **Portfolio**: [abhishekgurjar.boad.in](https://abhishekgurjar.boad.in/)
 
 ---
